@@ -1,0 +1,148 @@
+/* Base Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #21233a; /* Deep dark blue matching reference */
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Logo */
+.header {
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 60px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #b0b3c6; /* Soft grayish blue for readability */
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Action Box & Button */
+.action-box {
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: #6941ff; /* Purple accent color */
+    color: #ffffff;
+    border: none;
+    padding: 16px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #552ee6;
+}
+
+/* Generated Numbers List */
+.number-list {
+    display: none; /* Hidden until generated */
+    flex-direction: column;
+    gap: 10px;
+    background-color: #2b2e4a;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #3c3f60;
+}
+
+.number-list.active {
+    display: flex;
+}
+
+.number-item {
+    background-color: #21233a;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    color: #e0e2ff;
+}
+
+/* Right Image */
+.hero-image {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .hero {
+        flex-direction: column;
+        margin-top: 40px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+    }
+    
+    .hero-image {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+}
